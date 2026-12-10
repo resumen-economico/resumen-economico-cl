@@ -102,8 +102,8 @@ def synthesize(script: str, mp3_path: Path) -> int:
                 "-m", str(model),
                 "-i", str(txt),
                 "-f", str(wav),
-                "--length-scale", "1.05",
-                "--sentence-silence", "0.4",
+                "--length-scale", "0.84",
+                "--sentence-silence", "0.3",
             ],
             check=True,
         )
