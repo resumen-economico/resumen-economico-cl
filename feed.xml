@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Resumen económico mundial</title>
+    <link>https://resumen-economico.github.io/resumen-economico-cl/</link>
+    <atom:link href="https://resumen-economico.github.io/resumen-economico-cl/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>es-cl</language>
+    <description>Resumen diario de la economía mundial con análisis, pensado para escuchar desde Chile. Preparado automáticamente con IA a partir de fuentes públicas citadas en cada episodio. No es una recomendación de inversión.</description>
+    <itunes:summary>Resumen diario de la economía mundial con análisis, pensado para escuchar desde Chile. Preparado automáticamente con IA a partir de fuentes públicas citadas en cada episodio. No es una recomendación de inversión.</itunes:summary>
+    <itunes:author>Resumen económico mundial</itunes:author>
+    <itunes:owner>
+      <itunes:name>Resumen económico mundial</itunes:name>
+      <itunes:email>resumeneconomicodiario@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://resumen-economico.github.io/resumen-economico-cl/cover.jpg"/>
+    <image>
+      <url>https://resumen-economico.github.io/resumen-economico-cl/cover.jpg</url>
+      <title>Resumen económico mundial</title>
+      <link>https://resumen-economico.github.io/resumen-economico-cl/</link>
+    </image>
+    <itunes:category text="News">
+      <itunes:category text="Business News"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <lastBuildDate>Thu, 10 Dec 2026 15:32:35 +0000</lastBuildDate>
+
+  </channel>
+</rss>
